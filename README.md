@@ -1,6 +1,7 @@
 # Sistema Acadêmico
 
 > Sistema acadêmico em Python para cadastro de estudantes, disciplinas e notas, com emissão de ficha acadêmica. Desenvolvido para o **Técnico em Informática para Internet (TIPI)** do **Instituto Federal do Espírito Santo, Campus Colatina** por Isaque Neves Marriel.
+> Professor: Renan Osório Rios
 
 O sistema tem duas formas de uso: um **menu no terminal** e uma **interface web** feita com Flask.
 
